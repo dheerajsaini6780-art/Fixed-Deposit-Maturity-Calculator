@@ -1,6 +1,6 @@
 # Fixed Deposit Maturity & Premature Closure Calculator
 
-A C++17 console application that calculates maturity values and early-closure payouts for four Regular, Senior Citizen, and Tax-Saver fixed deposits.
+A C++17 student console project that calculates maturity values and early-closure payouts for four Regular, Senior Citizen, and Tax-Saver deposits. It demonstrates inheritance, virtual functions, function overriding, and exception handling.
 
 ## Features
 
